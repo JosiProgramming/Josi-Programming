@@ -32,17 +32,3 @@
 
 <br clear="right"/>
 
-<h3 align="center">📈 Atividades </h3>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JosiProgramming&bg_color=000000&color=34d399&line=10b981&point=6ee7b7&area=true&area_color=064e3b&hide_border=true" alt="Activity Graph" />
-</p>
-
----
-
-<h3 align="center">📊 GitHub Status</h3>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JosiProgramming&show_icons=true&bg_color=135,000000,064e3b&title_color=34d399&text_color=ecfdf5&icon_color=10b981&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JosiProgramming&layout=compact&bg_color=135,000000,064e3b&title_color=34d399&text_color=ecfdf5&hide_border=true" />
-</p>
